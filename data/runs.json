@@ -1,15 +1,27 @@
 [
   {
-    "id": 52013516501,
+    "id": 52064250788,
     "name": "Collect data",
     "event": "schedule",
     "branch": "main",
     "sha": "33e0044cb991e50a466d5ba658b480e5c9002d4d",
     "status": "in_progress",
     "conclusion": null,
+    "created_at": "2026-12-27T05:42:13Z",
+    "run_started_at": "2026-12-27T05:42:13Z",
+    "updated_at": "2026-12-27T05:42:21Z"
+  },
+  {
+    "id": 52013516501,
+    "name": "Collect data",
+    "event": "schedule",
+    "branch": "main",
+    "sha": "33e0044cb991e50a466d5ba658b480e5c9002d4d",
+    "status": "completed",
+    "conclusion": "success",
     "created_at": "2026-12-26T21:47:59Z",
     "run_started_at": "2026-12-26T21:47:59Z",
-    "updated_at": "2026-12-26T21:48:07Z"
+    "updated_at": "2026-12-26T21:49:33Z"
   },
   {
     "id": 51951138771,
